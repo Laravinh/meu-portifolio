@@ -25,9 +25,7 @@ Durante o desenvolvimento, foram praticados conceitos de estruturação HTML, es
 
 ## 💻 Como acessar
 
-O projeto pode ser visualizado por meio do portfólio:
-
-[Meu portfólio](https://laravinh.github.io/meu-portifolio/)
+[Acessar Café Aurora](https://laravinh.github.io/meu-portifolio/assets/cafe-aurora/index.html)
 
 ---
 Desenvolvido como projeto de prática em Desenvolvimento Front-end.
