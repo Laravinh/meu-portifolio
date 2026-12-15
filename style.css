@@ -57,8 +57,11 @@ p {
 }
 .perfil p {
     margin: 4px 0;
-    line-height: 1.2;
+    line-height: 1.3;
     text-align: center;
+    text-align-last: center;
+    word-spacing: normal;
+}
 }
 /* =========================
    BOTÕES DA PÁGINA INICIAL
